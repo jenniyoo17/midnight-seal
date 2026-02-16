@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Midnight Seal | Love Between Lines</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="bg-overlay"></div>
+    <canvas id="stars-canvas"></canvas>
+    <div id="petals-container"></div>
+    <div id="fog-layer"></div>
+
+    <div id="story-overlay">
+        <div class="story-content">
+            <div class="story-ornament top">✦</div>
+            <p class="story-line">In the silence of the Midnight Park...</p>
+            <p class="story-line">Two lines were written, never to meet.</p>
+            <p class="story-line">The moon gazes upon a broken seal.</p>
+            <button id="start-story" onclick="startGame()">
+                <span class="btn-text">Unseal the Legend</span>
+                <span class="btn-glow"></span>
+            </button>
+            <div class="story-ornament bottom">✦</div>
+        </div>
+    </div>
+
+    <div class="scroll-wrapper">
+        <div class="parchment" data-spirit-id="XI_XIAO_777">
+            
+            <div class="vertical-seal">深夜之印</div>
+            
+            <h1 class="ancient-title">
+                <span class="title-ornament">❖</span>
+                The Forbidden Script
+                <span class="title-ornament">❖</span>
+            </h1>
+            
+            <div id="stage-display">
+                <span class="stage-symbol">☯</span>
+                Seal Level: <span id="stage-num">1</span>/3
+                <span class="stage-symbol">☯</span>
+            </div>
+
+            <div class="input-area">
+                <input type="text" id="userInput" placeholder="Name the Spirit..." autocomplete="off">
+                <div class="input-underline"></div>
+            </div>
+            
+            <button id="mainBtn" class="brush-btn" onclick="checkStage()">
+                <span class="btn-inner">Commune</span>
+                <div class="stamp-ring"></div>
+            </button>
+            <button id="finalBtn" class="brush-btn final-seal" onclick="claimFlag()" style="display: none;">
+                <span class="btn-inner">Unite<br>the Lines</span>
+                <div class="stamp-ring"></div>
+            </button>
+
+            <div id="output">
+                <span class="output-prefix">✒</span>
+                The ink remains dry...
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
